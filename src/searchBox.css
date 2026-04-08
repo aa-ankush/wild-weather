@@ -1,0 +1,19 @@
+.search-box {
+    text-align: center;
+}
+
+.infoBox {
+    text-align: center;
+}
+
+.infoBox-content {
+    display: inline-block;
+    text-align: center;
+}
+
+.container {
+    background-image: 
+  radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.3) 0%, transparent 100%),
+    linear-gradient(180deg, #2980B9 0%, #6DD5FA 20%, #FFFFFF 100%);
+}
+
